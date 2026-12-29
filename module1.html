@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+    <title>Module 1 | AI Horizon</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;600;800&display=swap">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-mod="1">
+
+    <!-- Top Navigation -->
+    <div class="topbar">
+        <strong>AI Horizon</strong>
+        <button class="side-btn" id="menu" aria-label="Open menu">
+            Menu
+        </button>
+    </div>
+
+
+    <!-- Sidebar -->
+    <aside>
+
+        <h1>
+            <span>AI Horizon</span>
+        </h1>
+
+        <nav>
+            <a href="index.html">Home dashboard</a>
+            <a href="module1.html" class="active">Module 1: ML fundamentals</a>
+            <a href="module2.html">Module 2: Generative AI</a>
+            <a href="module3.html">Module 3: AI ethics</a>
+            <a href="module4.html">Module 4: AI in the real world</a>
+            <a href="challenge.html">The challenge</a>
+            <a href="glossary.html">Glossary</a>
+            <a href="references.html">References</a>
+        </nav>
+
+
+        <!-- Progress Box -->
+        <div class="progress-box">
+
+            <h4>Academy progress</h4>
+
+            <div class="bar">
+                <div class="fill" id="bar"></div>
+            </div>
+
+            <div id="pct">0% complete</div>
+
+            <div id="badges" style="margin:6px 0 10px">
+                Badges: none yet
+            </div>
+
+            <button class="side-btn" id="theme">
+                Toggle light/dark
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <div class="art" data-art="1"></div>
+
+        <h2>Module 1: ML fundamentals</h2>
+
+        <p class="lead">
+            Machine learning lets a program find patterns in data
+            instead of following hand-written rules.
+        </p>
+        <p>
+             <span class="read">About 4 min read · 6 lessons · 1 demo · 1 quiz</span>
+        </p>
+
+        <!-- Lessons -->
+        <h3>Lessons</h3>
+
+        <details open>
+
+            <summary>What is a model?</summary>
+
+            <p>
+                A model is a function which has adjustable values called parameters. 
+                For example the model could take the size of a house as input and predict its price. 
+                Initially the parameters are set to some arbitrary value and the output is not correct. 
+                During the training phase the parameters are adjusted so that the output of the model matches up with what was seen before.
+
+            </p>
+
+            <p>
+                In a simple case the model may have only 2 parameters – the slope and the intercept. 
+                These are the values that you will see changing in the example below.
+                Even in big modern models with billions of parameters the concept is the same. 
+                The data is used to tweak the values in the model rather than having to write the rules manually.
+
+            </p>
+
+        </details>
+
+
+        <details>
+
+            <summary>Supervised vs. unsupervised</summary>
+
+            <p>
+                In supervised learning the algorithm is trained on some labelled data. 
+                For example a photo may be labelled “cat” and an email might be labelled “spam”. 
+                The model will learn what the relationship is between the input and the label and use that knowledge to predict the label of a new input. 
+                Many AI applications like spam filters and pricing models utilize supervised learning.
+
+            </p>
+
+            <p>
+                Unsupervised learning works on unlabelled data and the model will find its own pattern or structure in the data.
+                It could group together customers with similar behaviour or identify unusual transactions. 
+                Reinforcement learning happens via trial and error where the model does something and gets rewarded or penalised and it will tend towards doing things which result in more reward. 
+                This type of learning is often used in gaming and robotics. Generally the type of data dictates which type of learning should be utilised.
+
+            </p>
+
+        </details>
+
+
+        <details>
+
+            <summary>Loss and gradient descent</summary>
+
+            <p>
+                Loss is a value which represents how much off the prediction was from the actual value. 
+                An example would be if a model predicted a house price of $300,000 and the real price is $350,000 the loss is some sort of average of the square of the differences. 
+                The smaller the loss, the better the predictions.
+
+            </p>
+
+            <p>
+                Gradient Descent is one type of algorithm that optimizes the model. 
+                It figures out what direction to change the parameters in order to minimize the loss and adjusts the parameters slightly in that direction. 
+                The amount of the change is known as the learning rate. If the learning rate is too small it will take forever for the model to train. 
+                If the learning rate is too big it will overshoot the correct parameters and oscillate. 
+                This process is done thousands or millions of times until the model gets to an area of low loss, kind of like a hiker going down a hill into a valley.
+
+            </p>
+
+        </details>
+
+
+        <details>
+
+            <summary>Overfitting and testing</summary>
+
+            <p>
+                An overfitted model is one that has memorised the training data and not learnt the underlying pattern. 
+                It will do well on previously seen examples and badly on unseen data, similar to a student that has just memorised last year's answers. 
+                An underfitted model is one that is too simple to pick up on the correct pattern.
+
+            </p>
+            <p>
+                Overfitting can be detected by pre-splitting the data. 
+                The training set is used to train the model and the test set which is kept hidden whilst training is used to see if the algorithm generalises to new data. 
+                If the training accuracy is high and the test accuracy is low then the model may be overfitting. 
+                Solutions could be to collect more data, simplify the model or stop the training process earlier.
+
+            </p>
+
+                </details>
+        
+                <details>
+                    
+            <summary>A model learning, with numbers</summary>
+            <p>
+                The lessons above stay abstract on purpose. As an example, let's say that the task at hand is to bulid a model to predict house prices.
+                Your model starts as the line <code>price = 50 &times; size + 100</code>,
+                where size is in thousands of square feet and price is in
+                thousands of dollars.
+            </p>
+            <p>
+                Your first training house is 2,000 square feet and sold for
+                $350,000. The model predicts 50 &times; 2 + 100 = 200, so it is
+                off by 150. The loss for this one example is 150&sup2; = 22,500.
+                Using gradient descent the slope of the error squared is calculated and the values 50 and 100 are changed slightly in the direction that decreases the error. 
+                After several iterations the prediction may go up to 205 and 209 and eventually the line will get close to the real prices.
+                Note that the algorithm was never told that bigger houses should cost more; it figures this out based on the slope value.
+
+            </p>
+        </details>
+
+        <details>
+            <summary>Where machine learning fails</summary>
+            <p>
+               A model is only as good as the data that it was trained on. 
+               There are three common problems that keep reoccurring.
+               If the labels are bad the actual training examples were incorrect and the model will learn the errors.
+               If there is a distribution shift the world has changed since the training occurred – an old spam filter might not catch the current day’s scams because the language has evolved. 
+               Lastly, spurious correlations occur when the model picks up on something that should not matter, for example the pneumonia model at a hospital might predict based on what x-ray machine took the picture versus the condition of the lung.
+
+            </p>
+            <p>
+                Module 4 spends a lot of time on checking
+                output. A model that scores 95% on its test set can still be
+                badly wrong in the real world if the test set does not resemble the real world. The model may have learned to predict based on the wrong features, or it may have been trained on data that is not representative of the real world.
+            </p>
+        </details>
+        
+
+        <!-- Interactive Demo -->
+
+        <h3>Try it</h3>
+
+        <div class="box">
+
+            <h3>Train a line</h3>
+
+            <p>
+                The line starts in the wrong place. Each step of gradient
+                descent moves it closer to the data.
+            </p>
+
+            <canvas
+                id="cv"
+                width="600"
+                height="300"
+                role="img"
+                aria-label="Scatter plot with a line being fitted">
+            </canvas>
+
+            <div style="margin-top:12px">
+
+                <button class="btn" id="t1">
+                    Train 1 step
+                </button>
+
+                <button class="btn" id="t20">
+                    Train 20 steps
+                </button>
+
+                <button class="btn alt" id="rs">
+                    Reset
+                </button>
+
+            </div>
+
+            <div class="out" id="loss"></div>
+
+        </div>
+
+
+        <!-- Quiz -->
+        <h3>Check your understanding</h3>
+
+        <div id="quiz">
+
+            <fieldset>
+
+                <legend>What does the loss value measure?</legend>
+
+                <label>
+                    <input type="radio" name="q0" value="0">
+                    How wrong the predictions are
+                </label>
+
+                <label>
+                    <input type="radio" name="q0" value="1">
+                    How fast the model runs
+                </label>
+
+                <label>
+                    <input type="radio" name="q0" value="2">
+                    How much data was used
+                </label>
+
+            </fieldset>
+
+
+            <fieldset>
+
+                <legend>Which setup uses labeled examples?</legend>
+
+                <label>
+                    <input type="radio" name="q1" value="0">
+                    Unsupervised learning
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="1">
+                    Supervised learning
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="2">
+                    Neither
+                </label>
+
+            </fieldset>
+
+
+            <fieldset>
+
+                <legend>
+                    A model scores perfectly on training data but poorly
+                    on new data. This is called:
+                </legend>
+
+                <label>
+                    <input type="radio" name="q2" value="0">
+                    Underfitting
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="1">
+                    Normalization
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="2">
+                    Overfitting
+                </label>
+
+            </fieldset>
+
+
+            <button class="btn" id="check">
+                Check answers
+            </button>
+
+            <div class="msg" id="qmsg" aria-live="polite"></div>
+
+        </div>
+
+
+        <!-- Next Module -->
+        <p style="margin-top:36px">
+            <a href="module2.html" class="next">
+                Next module →
+            </a>
+        </p>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="shared.js"></script>
+
+</body>
+</html>

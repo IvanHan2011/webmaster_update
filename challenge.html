@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+    <title>The challenge | AI Horizon</title>
+
+    <!-- Fonts -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;600;800&display=swap">
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-mod="0">
+
+    <!-- Top navigation bar -->
+    <div class="topbar">
+        <strong>AI Horizon</strong>
+        <button class="side-btn" id="menu" aria-label="Open menu">Menu</button>
+    </div>
+
+    <!-- Sidebar navigation -->
+    <aside>
+        <h1>
+            <span>AI Horizon</span>
+        </h1>
+
+        <nav>
+            <a href="index.html">Home dashboard</a>
+            <a href="module1.html">Module 1: ML fundamentals</a>
+            <a href="module2.html">Module 2: Generative AI</a>
+            <a href="module3.html">Module 3: AI ethics</a>
+            <a href="module4.html">Module 4: AI in the real world</a>
+            <a href="challenge.html" class="active">The challenge</a>
+            <a href="glossary.html">Glossary</a>
+            <a href="references.html">References</a>
+        </nav>
+
+        <!-- Academy progress -->
+        <div class="progress-box">
+            <h4>Academy progress</h4>
+
+            <div class="bar">
+                <div class="fill" id="bar"></div>
+            </div>
+
+            <div id="pct">0% complete</div>
+
+            <div id="badges" style="margin:6px 0 10px">
+                Badges: none yet
+            </div>
+
+            <button class="side-btn" id="theme">Toggle light/dark</button>
+        </div>
+    </aside>
+
+    <!-- Main content -->
+    <main>
+
+        <!-- Banner art -->
+        <div class="art">
+            <svg viewBox="0 0 800 190" role="img" aria-label="The challenge">
+                <defs>
+                    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0" stop-color="#050b17"/>
+                        <stop offset="1" stop-color="#0a1c33"/>
+                    </linearGradient>
+                    <radialGradient id="hz" cx=".78" cy="1.15" r=".9">
+                        <stop offset="0" stop-color="#34f0b0" stop-opacity=".55"/>
+                        <stop offset="1" stop-color="#34f0b0" stop-opacity="0"/>
+                    </radialGradient>
+                    <pattern id="gr" width="32" height="32" patternUnits="userSpaceOnUse">
+                        <path d="M32 0H0V32" fill="none" stroke="#8fc0ff" stroke-opacity=".08"/>
+                    </pattern>
+                </defs>
+
+                <rect width="800" height="190" fill="url(#bg)"/>
+                <rect width="800" height="190" fill="url(#gr)"/>
+                <rect width="800" height="190" fill="url(#hz)"/>
+                <rect y="187" width="800" height="3" fill="#34f0b0"/>
+
+                <text x="36" y="76" fill="#34f0b0" font-size="14" letter-spacing="4" font-family="JetBrains Mono,monospace">DESIGN BRIEF</text>
+                <text x="36" y="122" fill="#fff" font-size="32" font-weight="800" font-family="Unbounded,Segoe UI,sans-serif">The challenge</text>
+
+                <g fill="none" stroke="#34f0b0" stroke-width="3">
+                    <circle cx="650" cy="95" r="62" stroke-opacity=".3"/>
+                    <circle cx="650" cy="95" r="40" stroke-opacity=".6"/>
+                    <circle class="pr" cx="650" cy="95" r="40"/>
+                    <path d="M630 96l15 15 27-31" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+                </g>
+            </svg>
+        </div>
+
+        <!-- Scrolling keyword marquee -->
+        <div class="marquee" aria-hidden="true">
+            <div class="mq">
+                <span>AI fundamentals</span>
+                <span>Practical techniques</span>
+                <span>Ethical use</span>
+                <span>Progress tracking</span>
+                <span>Badges</span>
+
+                <span>AI fundamentals</span>
+                <span>Practical techniques</span>
+                <span>Ethical use</span>
+                <span>Progress tracking</span>
+                <span>Badges</span>
+
+                <span>AI fundamentals</span>
+                <span>Practical techniques</span>
+                <span>Ethical use</span>
+                <span>Progress tracking</span>
+                <span>Badges</span>
+
+                <span>AI fundamentals</span>
+                <span>Practical techniques</span>
+                <span>Ethical use</span>
+                <span>Progress tracking</span>
+                <span>Badges</span>
+            </div>
+        </div>
+
+        <h2>The challenge</h2>
+
+        <p class="lead">
+            The 2026–27 TSA Webmaster prompt asks teams to design an interactive
+            AI learning portal for students in grades 9–12. The portal must explain
+            how AI works, teach students to use it effectively and ethically in
+            school, include at least three distinct learning sections, and add
+            gamification and progress tracking to keep learners engaged.
+        </p>
+
+        <p>
+            <span class="read">4 required components · 3 extra features · built from scratch</span>
+        </p>
+
+        <h3>How we answered each requirement</h3>
+
+        <details open>
+            <summary>Requirement 1 — Explain how AI works</summary>
+            <p>
+                <strong>What the prompt asks for:</strong> the portal must teach the
+                underlying mechanics of AI, not just its uses.
+            </p>
+            <p>
+                <strong>What we built:</strong> Modules 1 and 2 form the "how it works"
+                half of the site. Module 1 covers models, parameters, supervised vs.
+                unsupervised learning, loss, gradient descent, and overfitting, and
+                ends with a live canvas where students train a line by pressing
+                "Train" and watch the loss value drop in real time. Module 2 covers
+                tokens, transformers, attention, temperature and prompting, with a
+                next-word sampler that reshuffles token probabilities as the
+                temperature slider moves.
+            </p>
+            <p><a href="module1.html">Start with Module 1</a></p>
+        </details>
+
+        <details>
+            <summary>Requirement 2 — Teach effective and ethical use in school</summary>
+            <p>
+                <strong>What the prompt asks for:</strong> students should leave knowing
+                how to use AI well and responsibly, especially for schoolwork.
+            </p>
+            <p>
+                <strong>What we built:</strong> Module 3 handles ethics directly —
+                bias in data, privacy and data minimization, transparency and
+                accountability, and human oversight — and ends with a five-item
+                responsible-AI checklist that updates live as students tick boxes.
+                Module 4 turns those ideas into practice with a "pick the right tool"
+                exercise that sorts five school tasks into ordinary code, machine
+                learning, generative AI, or a human decision, and explains why.
+            </p>
+            <p><a href="module3.html">See AI ethics</a></p>
+        </details>
+
+        <details>
+            <summary>Requirement 3 — At least three distinct learning sections</summary>
+            <p>
+                <strong>What the prompt asks for:</strong> the content must be
+                organized into three or more clearly separate learning sections.
+            </p>
+            <p>
+                <strong>What we built:</strong> four full modules, each with six
+                lessons, one interactive demo, and one three-question quiz.
+                Module 1 is machine learning fundamentals, Module 2 is generative
+                AI, Module 3 is AI ethics, and Module 4 is AI in the real world.
+                Every module is linked from the sidebar, the home dashboard, and
+                the 3D module deck on the landing page, so a judge or student can
+                jump straight to any section.
+            </p>
+            <p><a href="module2.html">See generative AI</a></p>
+        </details>
+
+        <details>
+            <summary>Requirement 4 — Gamification and progress tracking</summary>
+            <p>
+                <strong>What the prompt asks for:</strong> the portal must reward
+                progress and show learners how far they have come.
+            </p>
+            <p>
+                <strong>What we built:</strong> each module ends with a quiz that
+                awards a named badge on a perfect score — 🏆 ML Rookie,
+                ⚡ Prompt Pro, 🛡️ Safe Builder, and 🧭 AI Navigator. Completion is
+                stored in <code>localStorage</code>, so it survives page reloads.
+                The sidebar shows a live progress bar and a badge list on every page,
+                and the home dashboard adds a circular progress ring plus four badge
+                slots that flip from "MODULE n" to "EARNED" as the student finishes
+                each section. A confetti burst and a toast notification fire when a
+                new badge is unlocked.
+            </p>
+            <p><a href="index.html">View the dashboard</a></p>
+        </details>
+
+                <h3>Extra features we added beyond the prompt</h3>
+
+       <div class="ggrid">
+    <div class="gcard">
+        <h4>Searchable glossary</h4>
+        <p>Students can search key terms or filter them by module.</p>
+        <a href="glossary.html">Open the glossary</a>
+    </div>
+    <div class="gcard">
+        <h4>Real-world practice</h4>
+        <p>Students match everyday tasks to the right approach and see why.</p>
+        <a href="module4.html">Try it in Module 4</a>
+    </div>
+    <div class="gcard">
+        <h4>Accessible viewing</h4>
+        <p>Light and dark modes and a layout that works on phones.</p>
+        <a href="index.html">Go to the home page</a>
+    </div>
+    <div class="gcard">
+        <h4>Live concept demos</h4>
+        <p>Animated visuals show ideas like gradient descent in action.</p>
+        <a href="module1.html">See it on Module 1</a>
+    </div>
+</div>
+
+        <h3>How we developed the site</h3>
+
+        <p>
+            We treated the prompt as a build spec and worked from it in five passes.
+        </p>
+
+        <details>
+            <summary>Step 1 — Read the prompt as a checklist</summary>
+            <p>
+                Before writing any HTML we broke the prompt into its four hard
+                requirements: explain how AI works, teach effective and ethical use
+                in school, include at least three distinct learning sections, and
+                add gamification with progress tracking. Every later decision had to
+                map back to one of those four lines. The "how we answer it" section
+                above is that checklist, written back out in the order the prompt
+                states it, so a judge can verify coverage at a glance.
+            </p>
+        </details>
+
+        <details>
+            <summary>Step 2 — Split the content into four modules</summary>
+            <p>
+                The prompt's "at least three sections" became four, because "how AI
+                works" naturally splits into mechanics (Module 1) and generative
+                models (Module 2), and "effective and ethical use" splits into
+                ethics (Module 3) and real-world application (Module 4). Each module
+                follows the same shape — four lessons, one interactive demo, one
+                quiz — so students can build a rhythm and judges can compare modules
+                fairly.
+            </p>
+        </details>
+
+        <details>
+            <summary>Step 3 — Make every concept interactive</summary>
+            <p>
+                A portal that only explains AI in text is a brochure, not a learning
+                tool. Each module got at least one hands-on demo: a live gradient
+                descent canvas in Module 1, a temperature slider that reshapes token
+                probabilities in Module 2, a responsible-AI checklist in Module 3,
+                and a task-to-tool matching exercise in Module 4. We also added a
+                live visual at the top of every module — a rolling loss curve, a
+                token stream, a fairness meter, an orbiting AI map — so the first
+                thing a student sees is something moving and reacting to them.
+            </p>
+        </details>
+
+        <details>
+            <summary>Step 4 — Build the gamification layer</summary>
+            <p>
+                The prompt asks for gamification and progress tracking, so each
+                module quiz awards a named badge on a perfect score. Progress is
+                stored in <code>localStorage</code> so it persists between pages and
+                reloads. The sidebar progress bar, the home dashboard's progress
+                ring, the four badge slots, the confetti burst, and the unlock toast
+                are all driven by the same single completion flag per module — one
+                source of truth, read from every page.
+            </p>
+        </details>
+
+        <details>
+            <summary>Step 5 — Design, test, and fix</summary>
+            <p>
+                The visual system is a dark "night-sky control room" with mint,
+                sky, and amber accents, built entirely in CSS custom properties so
+                light and dark modes share one stylesheet. We tested every page at
+                desktop and phone widths, toggled reduced motion, and walked through
+                each quiz both correctly and incorrectly to make sure the feedback
+                states looked right. Bugs we caught and fixed along the way include
+                a counter rule on this page that was rendering "0" instead of "L1"
+                on every lesson heading, a missing <code>display</code> on anchor
+                buttons, and a selector typo in the stylesheet that skipped the
+                first hero animation.
+            </p>
+        </details>
+
+        <h3>Our research</h3>
+
+        <p>
+            Our lessons draw on textbooks, published research and the NIST AI Risk
+            Management Framework. <a href="references.html">See the full reference list</a>.
+        </p>
+
+        <p style="margin-top:36px">
+            <a href="module4.html">← Previous module</a>
+            &nbsp;
+            <a href="references.html" class="next">See references →</a>
+        </p>
+
+    </main>
+
+    <!-- Shared JavaScript -->
+    <script src="shared.js"></script>
+
+</body>
+</html>
